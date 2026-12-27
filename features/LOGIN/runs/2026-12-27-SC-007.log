@@ -1,0 +1,19 @@
+SC-007 | 2026-12-27 | android 3.2.1 on Android 16, server web 5.9.1
+
+1. Signed in as QA_EmpA (the same sign-in as SC-008 step 3). MATCH
+2. Side menu: LEAVE: Apply Leave, My Leave Usage. TIME: Punch In/Out, My Attendance. MORE: Help, About. Logout.
+   Not there: Assign Leave, Leave List, Employee Attendance (the Admin menu had them earlier today). MATCH
+3. Each entry opened; nothing submitted, no punch made. MATCH
+
+| Item | Expected | Actual |
+|---|---|---|
+| My Leave Usage and Apply Leave, no entitlement given | no balance | "There Are No Entitlement Added, Please Contact Your System Administrator." |
+| My Attendance, Total Work Duration, no punch yet | 00:00 | 00:00 |
+| My Attendance, Total Leave Duration, no leave yet | 00:00 | 00:00 |
+| Punch In, last punch | none | none shown |
+| Punch In, time offered | phone clock 2:47 | 2:47 PM |
+
+Not checked: applying for leave itself, because QA_EmpA has no entitlement yet.
+Flow maestro/features/LOGIN/ess-menu.yaml: all steps COMPLETED.
+Result: PASS
+Screenshots: screens/2026-12-27-SC-007-ess-menu.png, -apply-leave.png, -my-attendance.png, -punch-in.png

@@ -1,0 +1,11 @@
+SC-006 | 2026-12-27 | web 5.9.1 | https://opensource-demo.orangehrmlive.com
+The box with the demo's published sign-in details is blacked out in the screenshots.
+
+Before: signed in as Admin by the QA. Open page: /web/index.php/pim/viewPersonalDetails/empNumber/188, showing QA_EmpB T261227B.
+1. Logged out: login page.
+2. Pressed Back.
+   At once: the address was still the profile address, but the page held no QA_EmpB data (HTML and all fields searched). No screenshot of this instant.
+   After 4 s: path /web/index.php/auth/login, sign-in form present, no QA_EmpB data.
+3. Opened the profile address directly. After 3 s: path /web/index.php/auth/login, sign-in form present, no QA_EmpB data.
+Expected: login page both times, nothing from the profile. Actual: the same. MATCH
+Screenshots: screens/2026-12-27-SC-006-after-back.png, screens/2026-12-27-SC-006-saved-link.png

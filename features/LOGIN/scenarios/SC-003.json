@@ -1,0 +1,31 @@
+{
+  "id": "SC-003",
+  "title": "Empty username or password is refused and marked as required",
+  "layer": "web",
+  "priority": "P1",
+  "ac": [
+    "AC-3"
+  ],
+  "preconditions": [
+    "Nobody is signed in"
+  ],
+  "steps": [
+    "Leave both fields empty and press Login",
+    "Enter only the username QA_EmpA and press Login",
+    "Reload, leave the username empty; the QA enters any text as password and presses Login"
+  ],
+  "expected": "Nobody is signed in after any step. Step 1 marks both fields as required, step 2 only the password, step 3 only the username.",
+  "flow": null,
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-003.log",
+    "runs/screens/2026-12-27-SC-003-both-empty.png",
+    "runs/screens/2026-12-27-SC-003-password-empty.png",
+    "runs/screens/2026-12-27-SC-003-username-empty.png"
+  ],
+  "bug": null,
+  "learned": [
+    "L-003"
+  ]
+}

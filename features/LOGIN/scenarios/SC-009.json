@@ -1,0 +1,33 @@
+{
+  "id": "SC-009",
+  "title": "The app accepts the right server URL and refuses a wrong one",
+  "layer": "android",
+  "priority": "P1",
+  "ac": [
+    "AC-8"
+  ],
+  "preconditions": [
+    "Nobody is signed in and the server URL screen is open"
+  ],
+  "steps": [
+    "Enter https://example.com and continue",
+    "Enter https://opensource-demo.orangehrmlive.com and continue"
+  ],
+  "expected": "Step 1 shows an \"Invalid URL\" message and stays on the URL screen. Step 2 opens the login page.",
+  "flow": null,
+  "audit": [],
+  "status": "fail",
+  "evidence": [
+    "runs/2026-12-27-SC-009.log",
+    "runs/screens/2026-12-27-SC-009-right-url-capital.png",
+    "runs/screens/2026-12-27-SC-009-wrong-url.png",
+    "runs/screens/2026-12-27-SC-009-login-page.png"
+  ],
+  "bug": "BUG-001",
+  "notes": "Step 1 matches. Step 2 fails only when the address starts with a capital H, which the field puts in by itself.",
+  "learned": [
+    "L-010",
+    "L-011",
+    "L-012"
+  ]
+}

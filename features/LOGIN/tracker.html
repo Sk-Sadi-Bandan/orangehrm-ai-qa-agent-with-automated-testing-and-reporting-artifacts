@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LOGIN QA tracker</title><style>:root{color-scheme:light dark;--bg:#fff;--fg:#1d2433;--mut:#5b6577;--line:#dfe3ea;--card:#f5f7fa;--ok:#1a7f4b;--bad:#c0392b;--warn:#8a5a00}
+@media(prefers-color-scheme:dark){:root{--bg:#14171f;--fg:#e6e9f0;--mut:#9aa4b5;--line:#2a3140;--card:#1c212c;--ok:#4cc38a;--bad:#ff7a6b;--warn:#e5b45a}}
+body{font:15px/1.5 system-ui,sans-serif;background:var(--bg);color:var(--fg);max-width:1100px;margin:auto;padding:24px 16px}
+h1{margin:0 0 4px}h2{margin:32px 0 8px;border-bottom:2px solid var(--line)}h3{margin:20px 0 6px;font-size:15px}.mut{color:var(--mut)}
+.cards{display:flex;flex-wrap:wrap;gap:10px;margin:12px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px 14px;min-width:84px}.card b{display:block;font-size:22px}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%}th,td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}th{color:var(--mut)}
+.badge{font-weight:600;white-space:nowrap}.pass,.ready,.verified-fixed{color:var(--ok)}.fail,.blocked,.open,.reopened{color:var(--bad)}.at-risk,.needs-info,.ready-for-retest{color:var(--warn)}
+.warn{border:1px solid var(--warn);border-radius:6px;padding:8px}</style></head><body>
+<h1>LOGIN QA tracker</h1>
+<p class="mut">Phase done · owner qa1 · app version web 5.9.1, android 3.2.1 · updated 2026-12-27T08:54:56.127Z</p>
+<p>Recommendation: <span class="badge blocked">blocked</span> <span class="mut">(a human signs off)</span></p>
+
+<h2>Scenarios (11)</h2>
+<div class="wrap"><table><tr><th>ID</th><th>Layer</th><th>Priority</th><th>Title</th><th>Criteria</th><th>Status</th><th>Bug</th></tr><tr><td>SC-001</td><td>web</td><td>P0</td><td>An ESS user signs in and gets only ESS functions</td><td>AC-1, AC-7</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-002</td><td>web</td><td>P0</td><td>A wrong username and a wrong password get the same error</td><td>AC-1, AC-2</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-003</td><td>web</td><td>P1</td><td>Empty username or password is refused and marked as required</td><td>AC-3</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-004</td><td>web</td><td>P0</td><td>A disabled user cannot sign in</td><td>AC-4</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-005</td><td>web</td><td>P1</td><td>Logout returns the user to the login page</td><td>AC-5</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-006</td><td>web</td><td>P0</td><td>After logout, Back and a saved link lead to the login page</td><td>AC-6</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-007</td><td>android</td><td>P0</td><td>An ESS user signs in to the app and gets only ESS functions</td><td>AC-1, AC-7</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-008</td><td>android</td><td>P0</td><td>In the app, a wrong username and a wrong password get the same error</td><td>AC-1, AC-2</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-009</td><td>android</td><td>P1</td><td>The app accepts the right server URL and refuses a wrong one</td><td>AC-8</td><td><span class="badge fail">fail</span></td><td>BUG-001</td></tr><tr><td>SC-010</td><td>android</td><td>P1</td><td>The user is still signed in after closing and reopening the app</td><td>AC-9</td><td><span class="badge pass">pass</span></td><td></td></tr><tr><td>SC-011</td><td>android</td><td>P0</td><td>After logout in the app nothing inside can be seen without signing in again</td><td>AC-10</td><td><span class="badge pass">pass</span></td><td></td></tr></table></div>
+<h2>Bugs (1 open of 1)</h2>
+<div class="wrap"><table><tr><th>ID</th><th>Layer</th><th>Severity</th><th>Title</th><th>Status</th><th>Retest version</th><th>Scenario</th></tr><tr><td>BUG-001</td><td>android (inferred)</td><td>S3</td><td>The app refuses a correct server URL that starts with a capital H, and the URL field puts that capital in by itself</td><td><span class="badge open">open</span></td><td></td><td>SC-009</td></tr></table></div>
+<h2>Open questions</h2><p class="mut">None</p>
+<h2>Blockers</h2><p class="mut">None</p>
+<p>Next action: on a new Android app version, re-test SC-009 and update BUG-001</p>
+</body></html>

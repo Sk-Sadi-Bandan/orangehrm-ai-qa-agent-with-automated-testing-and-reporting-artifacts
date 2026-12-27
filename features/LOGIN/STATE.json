@@ -1,0 +1,18 @@
+{
+  "feature": "LOGIN",
+  "phase": "done",
+  "owner": "qa1",
+  "currentScenario": null,
+  "lastCompletedStep": "Signed off by qa1 with BUG-001 as a known risk",
+  "nextAction": "on a new Android app version, re-test SC-009 and update BUG-001",
+  "build": "web 5.9.1, android 3.2.1",
+  "env": "demo",
+  "openQuestions": [],
+  "blockers": [],
+  "lastActor": "agent",
+  "updatedAt": "2026-12-27T08:54:56.127Z",
+  "signOff": {
+    "by": "qa1",
+    "at": "2026-12-27T08:54:56.127Z"
+  }
+}

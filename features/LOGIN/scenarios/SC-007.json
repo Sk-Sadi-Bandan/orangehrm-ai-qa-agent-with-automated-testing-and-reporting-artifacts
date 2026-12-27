@@ -1,0 +1,36 @@
+{
+  "id": "SC-007",
+  "title": "An ESS user signs in to the app and gets only ESS functions",
+  "layer": "android",
+  "priority": "P0",
+  "ac": [
+    "AC-1",
+    "AC-7"
+  ],
+  "preconditions": [
+    "QA_EmpA exists with an Enabled ESS account",
+    "The app is connected to the demo and nobody is signed in"
+  ],
+  "steps": [
+    "The QA signs in as QA_EmpA",
+    "Read the main menu",
+    "Open the leave and attendance entries and read what they offer"
+  ],
+  "expected": "The user is signed in. Applying for leave, own leave and own punch in/out are offered. Assigning leave, other people's leave and other people's attendance are not offered.",
+  "flow": "maestro/features/LOGIN/ess-menu.yaml",
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-007.log",
+    "runs/screens/2026-12-27-SC-007-ess-menu.png",
+    "runs/screens/2026-12-27-SC-007-apply-leave.png",
+    "runs/screens/2026-12-27-SC-007-my-attendance.png",
+    "runs/screens/2026-12-27-SC-007-punch-in.png"
+  ],
+  "bug": null,
+  "learned": [
+    "L-014",
+    "L-015"
+  ],
+  "notes": "Applying for leave was not tried: QA_EmpA has no entitlement yet. That belongs to LEAVE."
+}

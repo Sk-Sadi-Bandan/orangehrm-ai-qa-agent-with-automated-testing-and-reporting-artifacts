@@ -1,0 +1,11 @@
+SC-002 | 2026-12-27 | web 5.9.1 | https://opensource-demo.orangehrmlive.com
+The box with the demo's published sign-in details is blacked out in the screenshots.
+
+1. The QA tried a username that does not exist (QA_nouser_1227 was agreed; the page clears the field, so the typed name is the QA's word). Message: "Invalid credentials". No field error. Still on the login page.
+   Screenshot: screens/2026-12-27-SC-002-wrong-username.png
+2. Page reloaded first, no message on it. The QA tried QA_EmpA with a wrong password (typed name is the QA's word again). Message: "Invalid credentials". No field error. Still on the login page.
+   Screenshot: screens/2026-12-27-SC-002-wrong-password.png
+   Steps 1 and 2 show word for word the same message, and it does not say which field was wrong. MATCH
+3. Page reloaded. The QA signed in as QA_EmpA with the right password. The sign-in worked and the page text names QA_EmpA T261227A. MATCH
+   So the account was working, and step 2 was refused because of the password.
+   Screenshot: screens/2026-12-27-SC-002-right-password.jpg

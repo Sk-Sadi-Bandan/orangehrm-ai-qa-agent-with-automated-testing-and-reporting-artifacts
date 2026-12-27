@@ -1,0 +1,7 @@
+SC-008 | 2026-12-27 | android 3.2.1, login page web 5.9.1 in a Chrome tab
+
+1. The QA tried a username that does not exist (QA_NoUser, the QA's word; the page empties the fields). Message: "Invalid credentials". Still on the login page.
+2. The QA tried QA_EmpA with a wrong password (the QA's word; the page empties the fields). Message: "Invalid credentials", the same as in step 1. Still on the login page. MATCH
+3. The QA signed in as QA_EmpA with the right password. The app opened My Leave Usage; the side menu shows QA_EmpA T261227A. MATCH
+Result: PASS
+Screenshots: screens/2026-12-27-SC-008-wrong-username.png, -wrong-password.png, -signed-in.png

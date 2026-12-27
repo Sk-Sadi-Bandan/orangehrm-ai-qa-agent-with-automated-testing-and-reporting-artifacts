@@ -1,0 +1,28 @@
+{
+  "id": "SC-005",
+  "title": "Logout returns the user to the login page",
+  "layer": "web",
+  "priority": "P1",
+  "ac": [
+    "AC-5"
+  ],
+  "preconditions": [
+    "A user is signed in"
+  ],
+  "steps": [
+    "Open the menu at the top right",
+    "Choose Logout"
+  ],
+  "expected": "The login page opens.",
+  "flow": "web/flow-cards/logout.md",
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-005.log",
+    "runs/screens/2026-12-27-SC-005-after-logout.png"
+  ],
+  "bug": null,
+  "learned": [
+    "L-001"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "SC-008",
+  "title": "In the app, a wrong username and a wrong password get the same error",
+  "layer": "android",
+  "priority": "P0",
+  "ac": [
+    "AC-1",
+    "AC-2"
+  ],
+  "preconditions": [
+    "QA_EmpA has signed in successfully once",
+    "The app is connected to the demo and nobody is signed in"
+  ],
+  "steps": [
+    "The QA signs in with a username that does not exist; note the message",
+    "The QA signs in as QA_EmpA with a wrong password; note the message",
+    "The QA signs in as QA_EmpA with the right password"
+  ],
+  "expected": "The first two sign-ins are refused with word for word the same message, which does not say which field was wrong. The third sign-in works.",
+  "flow": null,
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-008.log",
+    "runs/screens/2026-12-27-SC-008-wrong-username.png",
+    "runs/screens/2026-12-27-SC-008-wrong-password.png",
+    "runs/screens/2026-12-27-SC-008-signed-in.png"
+  ],
+  "bug": null,
+  "learned": [
+    "L-013"
+  ]
+}

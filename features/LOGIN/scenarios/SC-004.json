@@ -1,0 +1,30 @@
+{
+  "id": "SC-004",
+  "title": "A disabled user cannot sign in",
+  "layer": "web",
+  "priority": "P0",
+  "ac": [
+    "AC-4"
+  ],
+  "preconditions": [
+    "QA_EmpC exists with a Disabled ESS account and a password the QA knows",
+    "Nobody is signed in"
+  ],
+  "steps": [
+    "The QA signs in as QA_EmpC with the right password",
+    "Open the dashboard address directly"
+  ],
+  "expected": "The sign-in is refused, and the dashboard address leads to the login page.",
+  "flow": null,
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-004.log",
+    "runs/screens/2026-12-27-SC-004-refused.png",
+    "runs/screens/2026-12-27-SC-004-dashboard-link.png"
+  ],
+  "bug": null,
+  "learned": [
+    "L-009"
+  ]
+}

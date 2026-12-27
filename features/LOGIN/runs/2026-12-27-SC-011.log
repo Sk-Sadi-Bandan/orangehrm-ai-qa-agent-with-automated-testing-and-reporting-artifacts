@@ -1,0 +1,9 @@
+SC-011 | 2026-12-27 | android 3.2.1 on Android 16, server web 5.9.1
+
+1. Logout in the side menu: the server URL screen opened. MATCH
+2. Back, then the app opened again: server URL screen, no inside data. MATCH
+3. App closed completely and opened again: server URL screen, no inside data. MATCH
+4. Continue: the login page opened with an empty Username and Password. MATCH
+A first run was not counted: the tool did not hit the Logout button.
+Result: PASS
+Screenshots: screens/2026-12-27-SC-011-after-logout.png, -reopened.png, -login-page.png

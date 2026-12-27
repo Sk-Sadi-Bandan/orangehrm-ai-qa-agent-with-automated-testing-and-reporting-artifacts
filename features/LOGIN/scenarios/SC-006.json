@@ -1,0 +1,31 @@
+{
+  "id": "SC-006",
+  "title": "After logout, Back and a saved link lead to the login page",
+  "layer": "web",
+  "priority": "P0",
+  "ac": [
+    "AC-6"
+  ],
+  "preconditions": [
+    "A user is signed in and the profile page of QA_EmpB is open; its address is noted"
+  ],
+  "steps": [
+    "Log out",
+    "Press the browser Back button",
+    "Open the noted address directly"
+  ],
+  "expected": "Both times the login page opens and nothing from the QA_EmpB profile is shown.",
+  "flow": null,
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-006.log",
+    "runs/screens/2026-12-27-SC-006-after-back.png",
+    "runs/screens/2026-12-27-SC-006-saved-link.png"
+  ],
+  "bug": null,
+  "learned": [
+    "L-002"
+  ],
+  "notes": "Right after Back the old address showed for a moment. The page held no profile data then, but that instant has no screenshot."
+}
