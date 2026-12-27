@@ -1,0 +1,25 @@
+{
+  "title": "bug",
+  "type": "object",
+  "required": ["id", "title", "type", "layer", "attribution", "severity", "priority", "steps", "expected", "actual", "reproduced", "build", "env", "evidence", "scenario", "fix", "status", "history"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^BUG-\\d{3,}$" },
+    "title": { "type": "string", "minLength": 1 },
+    "type": { "enum": ["functional", "data", "ui"] },
+    "layer": { "enum": ["web", "android", "server", "unknown"] },
+    "attribution": { "enum": ["inferred", "evidenced"] },
+    "severity": { "enum": ["S1", "S2", "S3", "S4"] },
+    "priority": { "enum": ["P0", "P1", "P2", "P3"] },
+    "steps": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1 } },
+    "expected": { "type": "string", "minLength": 1 },
+    "actual": { "type": "string", "minLength": 1 },
+    "reproduced": { "type": "string", "minLength": 1 },
+    "build": { "type": "string", "minLength": 1 },
+    "env": { "enum": ["demo"] },
+    "evidence": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^runs/" } },
+    "scenario": { "type": "string", "pattern": "^SC-\\d{3,}$" },
+    "fix": { "type": ["object", "null"], "properties": { "version": { "type": "string", "minLength": 1 } } },
+    "status": { "enum": ["open", "needs-info", "ready-for-retest", "verified-fixed", "reopened", "not-a-bug", "wont-fix", "duplicate"] },
+    "history": { "type": "array", "items": { "type": "object" } }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "ask": [
+      "Bash(git commit *)",
+      "Bash(git push *)",
+      "Bash(node tools/qa.mjs sync --*)",
+      "PowerShell(git commit *)",
+      "PowerShell(git push *)",
+      "PowerShell(node tools/qa.mjs sync --*)",
+      "mcp__maestro__input_text"
+    ],
+    "deny": [
+      "Edit(//d/QA-Agent/*-qa-reference/**)",
+      "Read(//d/QA-Agent/*-qa-reference/.env*)",
+      "Edit(repos/**)",
+      "Read(.env.qa)",
+      "Edit(.env.qa)",
+      "Bash(git push --force*)",
+      "Bash(git push -f*)",
+      "PowerShell(git push --force*)",
+      "PowerShell(git push -f*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell|Grep|Glob|Monitor",
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PROJECT_DIR}/tools/guard.mjs"], "timeout": 15 }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          { "type": "command", "command": "node", "args": ["${CLAUDE_PROJECT_DIR}/tools/check-report.mjs"], "timeout": 30 }
+        ]
+      }
+    ]
+  }
+}

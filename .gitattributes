@@ -1,0 +1,5 @@
+*.jsonl merge=union
+*.log merge=union
+* text=auto eol=lf
+*.png binary
+*.jpg binary

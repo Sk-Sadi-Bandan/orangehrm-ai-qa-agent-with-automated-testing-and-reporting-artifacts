@@ -1,0 +1,22 @@
+# Read-only smoke check. Needs an app that is already signed in; submits nothing.
+# Opens Leave List and Punch In/Out from the side menu. The menu icon has no text or id, so it is tapped by position.
+appId: com.orangehrm.opensource
+---
+- launchApp
+- extendedWaitUntil:
+    visible: "My Leave Usage"
+    timeout: 20000
+- tapOn:
+    point: "5%,8%"
+- tapOn: "Leave List"
+- extendedWaitUntil:
+    notVisible: "Employee Attendance"
+    timeout: 10000
+- assertVisible: "Leave List"
+- tapOn:
+    point: "5%,8%"
+- tapOn: "Punch In/Out"
+- extendedWaitUntil:
+    visible: "Add Note"
+    timeout: 15000
+- assertVisible: "Punch (In|Out)"

@@ -1,0 +1,20 @@
+{
+  "id": "BUG-001",
+  "title": "TODO short, specific title",
+  "type": "functional",
+  "layer": "web",
+  "attribution": "inferred",
+  "severity": "S3",
+  "priority": "P1",
+  "steps": ["TODO step one"],
+  "expected": "TODO",
+  "actual": "TODO",
+  "reproduced": "TODO how it was repeated with fresh QA_ data",
+  "build": "TODO app version",
+  "env": "demo",
+  "evidence": ["runs/TODO.log"],
+  "scenario": "SC-001",
+  "fix": null,
+  "status": "open",
+  "history": []
+}

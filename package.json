@@ -1,0 +1,12 @@
+{
+  "name": "orangehrm-qa-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OrangeHRM QA agent: knowledge, skills and tools",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test \"tools/test/*.test.mjs\"",
+    "qa": "node tools/qa.mjs"
+  }
+}

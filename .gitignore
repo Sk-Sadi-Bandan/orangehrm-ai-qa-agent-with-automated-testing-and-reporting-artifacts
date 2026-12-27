@@ -1,0 +1,6 @@
+.env
+.env.*
+outbox/
+node_modules/
+repos/
+.claude/settings.local.json

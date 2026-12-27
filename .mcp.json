@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "maestro": {
+      "command": "cmd",
+      "args": ["/c", "maestro", "mcp"]
+    }
+  }
+}

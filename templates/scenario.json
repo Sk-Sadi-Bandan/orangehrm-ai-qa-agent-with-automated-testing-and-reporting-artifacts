@@ -1,0 +1,15 @@
+{
+  "id": "SC-001",
+  "title": "TODO what is checked, in one line",
+  "layer": "web",
+  "priority": "P1",
+  "ac": ["AC-1"],
+  "preconditions": [],
+  "steps": ["TODO step one"],
+  "expected": "TODO observable result, from a requirement or a recorded decision",
+  "flow": null,
+  "audit": [],
+  "status": "not-run",
+  "evidence": [],
+  "bug": null
+}

@@ -1,0 +1,15 @@
+{
+  "title": "learned line",
+  "type": "object",
+  "required": ["id", "at", "type", "text", "where", "scenario", "appVersion"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^L-\\d{3,}$" },
+    "at": { "type": "string", "format": "date-time" },
+    "type": { "enum": ["new-screen", "new-element", "new-state", "rule", "validation", "role-difference", "changed-behavior", "suspected-bug"] },
+    "text": { "type": "string", "minLength": 1 },
+    "where": { "type": "string", "minLength": 1 },
+    "scenario": { "type": "string", "pattern": "^SC-\\d{3,}$" },
+    "appVersion": { "type": "string", "minLength": 1 },
+    "bug": { "type": "string", "pattern": "^BUG-\\d{3,}$" }
+  }
+}

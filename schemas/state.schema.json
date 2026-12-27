@@ -1,0 +1,23 @@
+{
+  "title": "state",
+  "type": "object",
+  "required": ["feature", "phase", "owner", "currentScenario", "lastCompletedStep", "nextAction", "build", "env", "openQuestions", "blockers", "lastActor", "updatedAt"],
+  "properties": {
+    "feature": { "type": "string", "pattern": "^[A-Z][A-Z0-9]+(-\\d+)?$" },
+    "phase": { "enum": ["intake", "review", "design", "execution", "retest", "signoff", "done"] },
+    "owner": { "type": ["string", "null"], "minLength": 1 },
+    "currentScenario": { "type": ["string", "null"], "pattern": "^SC-\\d{3,}$" },
+    "lastCompletedStep": { "type": "string" },
+    "nextAction": { "type": "string" },
+    "build": { "type": "string" },
+    "env": { "enum": ["demo"] },
+    "openQuestions": { "type": "array", "items": { "type": "string" } },
+    "blockers": { "type": "array", "items": { "type": "string" } },
+    "lastActor": { "type": "string" },
+    "updatedAt": { "type": "string", "format": "date-time" },
+    "signOff": { "type": "object", "required": ["by", "at"], "properties": { "by": { "type": "string", "minLength": 1 }, "at": { "type": "string", "format": "date-time" } } }
+  },
+  "allOf": [
+    { "if": { "phase": ["done"] }, "then": { "required": ["signOff"] } }
+  ]
+}

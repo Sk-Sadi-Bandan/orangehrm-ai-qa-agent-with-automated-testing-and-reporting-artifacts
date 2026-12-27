@@ -1,0 +1,14 @@
+{
+  "feature": "__KEY__",
+  "phase": "intake",
+  "owner": null,
+  "currentScenario": null,
+  "lastCompletedStep": "",
+  "nextAction": "run the qa-intake skill",
+  "build": "",
+  "env": "demo",
+  "openQuestions": [],
+  "blockers": [],
+  "lastActor": "",
+  "updatedAt": "__NOW__"
+}
