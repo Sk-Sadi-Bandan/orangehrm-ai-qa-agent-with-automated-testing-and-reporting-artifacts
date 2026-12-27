@@ -1,0 +1,18 @@
+# LOGIN SC-007: the side menu of an ESS user. Read-only; submits nothing.
+# Start: signed in as a QA_ employee with the ESS role, any screen with the menu icon.
+# The menu icon has no text or id, so it is tapped by position.
+appId: com.orangehrm.opensource
+---
+- tapOn:
+    point: "5%,8%"
+- extendedWaitUntil:
+    visible: "Apply Leave"
+    timeout: 8000
+- assertVisible: "QA_.*"
+- assertVisible: "My Leave Usage"
+- assertVisible: "Punch In/Out"
+- assertVisible: "My Attendance"
+- assertNotVisible: "Assign Leave"
+- assertNotVisible: "Leave List"
+- assertNotVisible: "Employee Attendance"
+- tapOn: "My Leave Usage"

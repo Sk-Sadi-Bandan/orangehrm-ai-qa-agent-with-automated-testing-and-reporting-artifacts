@@ -1,0 +1,36 @@
+{
+  "id": "SC-001",
+  "title": "An ESS user signs in and gets only ESS functions",
+  "layer": "web",
+  "priority": "P0",
+  "ac": [
+    "AC-1",
+    "AC-7"
+  ],
+  "preconditions": [
+    "QA_EmpA exists with an Enabled ESS account",
+    "Nobody is signed in"
+  ],
+  "steps": [
+    "The QA signs in as QA_EmpA",
+    "Open Leave and read its menu",
+    "Open Time, Attendance and read its menu"
+  ],
+  "expected": "The user is signed in. Apply, My Leave, own punch in/out and own attendance records are offered. Assign Leave, Leave List, adding entitlements, leave types and other employees' attendance are not offered.",
+  "flow": "web/flow-cards/ess-menus.md",
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-001.log",
+    "runs/screens/2026-12-27-SC-001-leave-menu.jpg",
+    "runs/screens/2026-12-27-SC-001-attendance-menu.jpg",
+    "runs/screens/2026-12-27-SC-001-other-profile.jpg"
+  ],
+  "bug": null,
+  "learned": [
+    "L-004",
+    "L-005",
+    "L-006",
+    "L-007"
+  ]
+}

@@ -1,0 +1,9 @@
+SC-010 | 2026-12-27 | android 3.2.1 on Android 16, server web 5.9.1
+
+1. Signed in as QA_EmpA. The app was closed completely (force stop; no process left).
+2. Opened again: My Leave Usage opened, no server URL and no password asked. MATCH
+3. Side menu shows QA_EmpA T261227A. MATCH
+The same result was seen a second time a minute later.
+Not checked: reopening after a longer time or after a phone restart.
+Result: PASS
+Screenshot: screens/2026-12-27-SC-010-reopened.png

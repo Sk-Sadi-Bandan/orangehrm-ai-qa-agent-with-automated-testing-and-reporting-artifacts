@@ -1,0 +1,8 @@
+SC-003 | 2026-12-27 | web 5.9.1 | https://opensource-demo.orangehrmlive.com
+The box with the demo's published sign-in details is blacked out in the screenshots.
+
+1. Both fields empty, pressed Login: Username "Required", Password "Required", still on the login page. MATCH
+2. Username QA_EmpA, password empty, pressed Login: Password "Required", no error on Username, still on the login page. MATCH
+3. The QA left Username empty, typed a dummy password and pressed Login: Username "Required", no error on Password, still on the login page. MATCH
+   First try not counted: the page then showed Username filled and Password empty, so the step was repeated on a fresh page.
+Screenshots: screens/2026-12-27-SC-003-both-empty.png, screens/2026-12-27-SC-003-password-empty.png, screens/2026-12-27-SC-003-username-empty.png

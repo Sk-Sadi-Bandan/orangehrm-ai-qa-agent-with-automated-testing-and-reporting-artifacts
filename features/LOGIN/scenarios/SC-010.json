@@ -1,0 +1,29 @@
+{
+  "id": "SC-010",
+  "title": "The user is still signed in after closing and reopening the app",
+  "priority": "P1",
+  "ac": [
+    "AC-9"
+  ],
+  "preconditions": [
+    "QA_EmpA is signed in to the app"
+  ],
+  "steps": [
+    "Close the app completely",
+    "Open the app",
+    "Read the name in the side menu"
+  ],
+  "expected": "The app opens an inside screen without asking for the server URL or a password, and the side menu shows QA_EmpA T261227A.",
+  "layer": "android",
+  "flow": null,
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-010.log",
+    "runs/screens/2026-12-27-SC-010-reopened.png"
+  ],
+  "bug": null,
+  "learned": [
+    "L-016"
+  ]
+}

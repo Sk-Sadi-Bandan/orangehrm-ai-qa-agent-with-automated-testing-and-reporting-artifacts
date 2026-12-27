@@ -1,0 +1,6 @@
+SC-004 | 2026-12-27 | web 5.9.1 | https://opensource-demo.orangehrmlive.com
+
+Before: System Users, searched by username QA_EmpC: 1 record, QA_EmpC T261227C, role ESS, status Disabled.
+1. The QA tried to sign in as QA_EmpC with the right password (the page empties the fields, so this is the QA's word; the message below names the account state). Message: "Account disabled". Still on the login page. MATCH
+2. Opened /web/index.php/dashboard/index directly: the login page opened, nobody signed in. MATCH
+Screenshots: screens/2026-12-27-SC-004-refused.png, screens/2026-12-27-SC-004-dashboard-link.png

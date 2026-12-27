@@ -30,16 +30,16 @@ Do not guess a value. If it is missing it stays `TODO` and becomes a question. N
 
 The API is not a test layer. Read-only use to diagnose a problem is allowed after asking the QA.
 
-## Scope, in this order
+## Scope
+
+Only LOGIN is tested (decided by qa1, 2026-12-27).
 
 | Key | Feature | Layers |
 |---|---|---|
 | LOGIN | Login | web, android |
-| PIM | Create and maintain test employees | web |
-| LEAVE | Apply, assign, approve, balance (highest priority) | web, android |
-| ATT | Attendance: punch in/out and records | web, android |
 
-Out of scope: every other module. Leave setup screens (leave types, leave period, entitlements) may be used as preconditions only.
+Out of scope: every other module, including PIM, LEAVE and ATT, which were planned earlier. Do not start them unless the QA puts them back in scope. The Add Employee and System Users screens may be used only to prepare `QA_` accounts for LOGIN.
+The leave and attendance rules below stay as reference for the case that those modules come back.
 
 ## Roles
 

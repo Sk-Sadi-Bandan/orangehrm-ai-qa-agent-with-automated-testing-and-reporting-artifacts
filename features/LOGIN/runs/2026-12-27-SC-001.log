@@ -1,0 +1,17 @@
+SC-001 | 2026-12-27 | web 5.9.1 | https://opensource-demo.orangehrmlive.com
+
+1. The QA signed in as QA_EmpA. The user menu shows QA_EmpA T261227A. MATCH
+2. Leave menu: Apply; My Leave; Entitlements > My Entitlements; Reports > My Leave Entitlements and Usage Report.
+3. Time menu: Timesheets > My Timesheets; Attendance > My Records, Punch In/Out.
+Main menu: Leave, Time, My Info, Performance, Dashboard, Directory, Claim, Buzz.
+
+Expected to be offered
+  Apply: yes. My Leave: yes. Own punch in/out: yes. Own attendance records: yes. MATCH
+Expected not to be offered
+  Assign Leave: absent. Leave List: absent. Add Entitlements: absent. Leave Types: absent. Employee attendance records: absent. MATCH
+
+Extra check: sign-in led back to the last address asked for before it, the profile of QA_EmpB (employee 188).
+  As QA_EmpA that page shows only "No Records Found" and no QA_EmpB data. My Info opens QA_EmpA's own profile (employee 186).
+Tester mistake, not a finding: a guessed address, /attendance/viewAttendanceModule, gave a 404.
+Not checked: opening the pages that are not offered by typing their address.
+Screenshots: screens/2026-12-27-SC-001-leave-menu.jpg, screens/2026-12-27-SC-001-attendance-menu.jpg, screens/2026-12-27-SC-001-other-profile.jpg

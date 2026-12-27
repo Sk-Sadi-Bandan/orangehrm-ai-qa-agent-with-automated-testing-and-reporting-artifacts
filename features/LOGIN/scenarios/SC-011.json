@@ -1,0 +1,32 @@
+{
+  "id": "SC-011",
+  "title": "After logout in the app nothing inside can be seen without signing in again",
+  "priority": "P0",
+  "ac": [
+    "AC-10"
+  ],
+  "preconditions": [
+    "QA_EmpA is signed in to the app"
+  ],
+  "steps": [
+    "Tap Logout in the side menu",
+    "Press the phone's Back button, then open the app again",
+    "Close the app completely and open it again",
+    "Tap Continue on the server URL screen"
+  ],
+  "expected": "Step 1 opens the server URL screen. Steps 2 and 3 show the server URL screen and no inside data. Step 4 opens the login page, which asks for a username and password.",
+  "layer": "android",
+  "flow": null,
+  "audit": [],
+  "status": "pass",
+  "evidence": [
+    "runs/2026-12-27-SC-011.log",
+    "runs/screens/2026-12-27-SC-011-after-logout.png",
+    "runs/screens/2026-12-27-SC-011-reopened.png",
+    "runs/screens/2026-12-27-SC-011-login-page.png"
+  ],
+  "bug": null,
+  "learned": [
+    "L-017"
+  ]
+}

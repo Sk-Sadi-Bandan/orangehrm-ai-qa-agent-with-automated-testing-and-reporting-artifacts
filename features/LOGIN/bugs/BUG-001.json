@@ -1,0 +1,37 @@
+{
+  "id": "BUG-001",
+  "title": "The app refuses a correct server URL that starts with a capital H, and the URL field puts that capital in by itself",
+  "type": "functional",
+  "layer": "android",
+  "attribution": "inferred",
+  "severity": "S3",
+  "priority": "P1",
+  "steps": [
+    "Sign out of the Android app, so that the \"Enter OrangeHRM URL\" screen opens",
+    "Clear the Instance URL field completely",
+    "Type https://opensource-demo.orangehrmlive.com with the phone keyboard and leave the first letter as the field makes it (Https)",
+    "Tap Continue"
+  ],
+  "expected": "The login page opens, because the address is correct (AC-8). In a web address, https and Https mean the same.",
+  "actual": "The first letter becomes a capital H. \"Invalid URL Format\" is shown under the field and the login page does not open.",
+  "reproduced": "Twice: once with the text entered by tool, once typed by hand by the QA (reported by the QA, no screenshot). With a lower-case https the same address opens the login page.",
+  "build": "Android app 3.2.1 (Android 16), server web 5.9.1",
+  "env": "demo",
+  "evidence": [
+    "runs/2026-12-27-SC-009.log",
+    "runs/screens/2026-12-27-SC-009-right-url-capital.png",
+    "runs/screens/2026-12-27-SC-009-login-page.png"
+  ],
+  "scenario": "SC-009",
+  "fix": null,
+  "status": "open",
+  "history": [
+    {
+      "at": "2026-12-27T08:54:56.002Z",
+      "by": "qa1",
+      "from": "open",
+      "to": "open",
+      "note": "Accepted by qa1 as a known risk at the LOGIN sign-off on 2026-12-27. Stays open; re-check on a new app version."
+    }
+  ]
+}

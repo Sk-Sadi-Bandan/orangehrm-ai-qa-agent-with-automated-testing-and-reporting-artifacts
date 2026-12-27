@@ -1,0 +1,8 @@
+SC-005 | 2026-12-27 | web 5.9.1 | https://opensource-demo.orangehrmlive.com
+The box with the demo's published sign-in details is blacked out in the screenshots.
+
+Before: signed in as Admin by the QA, profile page of QA_EmpB T261227B open.
+1. Opened the menu at the top right: About, Support, Change Password, Logout.
+2. Chose Logout. After 3 s: path /web/index.php/auth/login, heading "Login", sign-in form present.
+Expected: the login page opens. Actual: the login page opened. MATCH
+Screenshot: screens/2026-12-27-SC-005-after-logout.png

@@ -1,0 +1,19 @@
+SC-009 | 2026-12-27 | android 3.2.1 on Android 16, server web 5.9.1
+
+Before: Logout in the app's side menu led to the server URL screen, with the last address filled in.
+Text was entered by tool, not on the phone's own keyboard. The field turned the first letter into a capital: https became Https.
+
+| Address as shown in the field | Result after Continue |
+|---|---|
+| Https://example.com | "Invalid URL Format" (seen twice) |
+| Https://opensource-demo.orangehrmlive.com | "Invalid URL Format", the login page does not open (seen once) |
+| https://example.com | stays on the screen; a red box at the bottom says "Invalid URL." for a short time, then "Having trouble locating your instance? Get help with configuring URL" (seen twice) |
+| https://opensource-demo.orangehrmlive.com | the login page opens in a Chrome tab |
+
+Expected: "Invalid URL" for the wrong address, the login page for the right one.
+Step 1: MATCH. Correction: this log first said there was no "Invalid URL" message. That was the agent's mistake; the red box was missed because it disappears quickly. It is in the screenshot.
+Step 2: MISMATCH when the address starts with Https, see BUG-001. With https it matches.
+Typed by hand by the QA on the phone's keyboard: the first letter became a capital H and Continue gave the error (the QA's word, no screenshot).
+Result: FAIL, BUG-001
+Runs not counted: two with a wrongly typed address (tool mistake).
+Screenshots: screens/2026-12-27-SC-009-right-url-capital.png, screens/2026-12-27-SC-009-wrong-url.png, screens/2026-12-27-SC-009-login-page.png
